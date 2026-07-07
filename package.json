@@ -1,0 +1,14 @@
+{
+  "name": "wireline",
+  "version": "0.1.0",
+  "description": "Find code that is BUILT but never WIRED. Reachability analysis from your real entry points (CJS + ESM), plus a declared-vs-detected boundary check — the CI gate for AI-generated code that compiles, passes tests, and is never actually called.",
+  "main": "src/index.js",
+  "bin": { "wireline": "bin/wireline.js" },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": ["dead-code", "unreachable", "reachability", "orphan", "unused", "ai-codegen", "code-review", "ci", "static-analysis", "entry-points"],
+  "author": "Gabriel Kerner",
+  "license": "MIT",
+  "engines": { "node": ">=18" }
+}
